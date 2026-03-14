@@ -1,0 +1,76 @@
+/* Container spacing to avoid touching the navbar */
+.product-container {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* Base Card Design */
+.product-card {
+  width: 18rem;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Image Container - keeps all images uniform */
+.img-container {
+  height: 200px;
+  background-color: #fcfcfc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.img-container img {
+  max-height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Card Body & Text */
+.card-body {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-weight: bold;
+  color: #8f10b7; /* Purple from your gradient */
+  font-size: 1.2rem;
+}
+
+/* Shop_Z Gradient Button */
+.btn-shopz {
+  background: linear-gradient(to right, #1325e8, #8f10b7);
+  border: none;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.btn-shopz:hover {
+  color: white;
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+/* Hover Effect for the entire Card */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(19, 37, 232, 0.15);
+}

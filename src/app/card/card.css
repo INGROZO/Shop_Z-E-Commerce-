@@ -1,0 +1,77 @@
+/* 1. Distance from Navbar and Carousel */
+.product-container {
+  margin-top: 80px; /* Adjust this for more/less distance from navbar */
+  margin-bottom: 80px;
+}
+
+/* 2. Card Styling */
+.product-card {
+  width: 18rem;
+  border: none;
+  border-radius: 15px; /* Softer corners */
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  background: #ffffff;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+/* 3. Image Container with subtle background */
+.img-container {
+  height: 220px;
+  background-color: #fcfcfc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-card img {
+  max-height: 100%;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+/* 4. Hover Effects */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(19, 37, 232, 0.15); /* Tinted shadow */
+}
+
+.product-card:hover img {
+  transform: scale(1.08); /* Slight zoom on image */
+}
+
+/* 5. Typography */
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  height: 2.6rem; /* Keeps titles aligned if text is long */
+  overflow: hidden;
+  color: #2c3e50;
+}
+
+.card-text {
+  font-size: 1.3rem;
+  color: #8f10b7; /* Using the purple from your gradient */
+  margin-bottom: 1.5rem;
+}
+
+/* 6. The Shop_Z Gradient Button */
+.btn-shopz {
+  background: linear-gradient(to right, #1325e8, #8f10b7);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  width: 100%;
+  transition: opacity 0.3s;
+}
+
+.btn-shopz:hover {
+  color: white;
+  filter: brightness(1.1);
+  box-shadow: 0 4px 15px rgba(143, 16, 183, 0.3);
+}

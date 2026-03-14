@@ -1,0 +1,16 @@
+<div class="container product-container">
+  <div class="row d-flex justify-content-center">
+    <div class="col-auto">
+      <div class="card product-card">
+        <div class="img-container">
+          <img [src]="product.image" class="card-img-top" alt="{{product.title}}">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">{{ product.title }}</h5>
+          <p class="card-text">${{ product.price }}</p>
+          <button  class="btn btn-shopz" [routerLink]="['/product', product.id]">Learn more</button>
+        </div>
+      </div>
+    </div>
+    </div>
+</div>

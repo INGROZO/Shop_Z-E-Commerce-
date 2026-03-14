@@ -1,0 +1,55 @@
+/* 1. Center the container and set a compact width */
+#accordionExample {
+  max-width: 600px; /* Adjust this value to make it more or less compact */
+  margin: 2rem auto; /* Centers the accordion horizontally */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.accordion-item {
+  /* Your specific gradient */
+  background: linear-gradient(to top right, #1325e8 -5%, #8f10b7 100%);
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+/* 2. Compact Header Styling */
+.accordion-button {
+  background: transparent !important;
+  color: white !important;
+  padding: 1rem 1.25rem; /* Reduced padding for compactness */
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+}
+
+/* 3. Make the arrow white and slightly smaller */
+.accordion-button::after {
+  filter: brightness(0) invert(1);
+  background-size: 0.8rem; 
+}
+
+/* 4. Compact Body Text */
+.accordion-body {
+  padding: 1rem 1.25rem; /* Matches the header padding */
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem; /* Smaller text for a compact look */
+  line-height: 1.5;
+  background-color: rgba(0, 0, 0, 0.05); /* Slight contrast from the header */
+}
+
+/* Optional: Smooth hover transition */
+.accordion-item:hover {
+  filter: saturate(1.2);
+  transition: all 0.3s ease;
+}

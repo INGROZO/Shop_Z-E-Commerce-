@@ -1,0 +1,31 @@
+<div class="container my-5">
+  <div class="card mb-3 mx-auto" style="max-width: 740px;">
+    <div class="row g-0">
+      <div class="col-md-4 d-flex align-items-center justify-content-center bg-light">
+        <img [src]='product.image' 
+             class="img-fluid rounded-start" 
+             alt="{{product.title}}" 
+             style="max-height: 250px; object-fit: contain;">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body p-4">
+          <span class="card-category">{{ product.category }}</span>
+          <h5 class="card-title">{{ product.title }}</h5>
+          
+          <div class="card-rating">
+            ★ {{ product.rating.rate }} <span class="text-muted fw-normal" style="font-size: 0.8rem;">(45 reviews)</span>
+          </div>
+
+          <p class="card-text text-truncate-2">{{ product.description }}</p>
+          
+          <h4 class="card-price">${{ product.price }}</h4>
+          
+          <div class="d-flex align-items-center justify-content-between mt-3">
+             <a href="#" class="btn btn-primary">Add to Cart</a>
+             <small class="text-success fw-bold"><i class="bi bi-check-circle"></i> In stock</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
